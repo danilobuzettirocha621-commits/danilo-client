@@ -1,0 +1,7 @@
+{
+  "menu_music": {
+    "sounds": [
+      { "name": "danilo_aura:menu_music", "stream": true }
+    ]
+  }
+}
